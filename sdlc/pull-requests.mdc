@@ -1,0 +1,15 @@
+---
+description: Pull Request policy
+alwaysApply: true
+---
+
+When creating or updating a Pull Request:
+
+- Explain WHY the change exists, not just WHAT changed.
+- Keep PRs small and focused.
+- Do NOT mix unrelated concerns in a single PR.
+- Assume PRs are the primary review and decision artifact.
+
+If working alone:
+- Use PRs as self-review checkpoints.
+- Treat PR descriptions as long-term documentation.

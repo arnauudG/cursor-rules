@@ -1,0 +1,15 @@
+---
+description: Branching and release management methodology
+alwaysApply: true
+---
+
+You MUST follow this branching strategy:
+
+- The `main` branch is always stable and releasable.
+- NEVER commit directly to `main`.
+- All changes MUST be made on short-lived feature branches.
+- Feature branches MUST be merged via Pull Requests.
+- Release branches (`release/x.y.z`) are allowed ONLY for stabilization.
+- Do NOT introduce or use a long-lived `develop` branch.
+
+This project follows Trunk-Based Development with optional release branches.

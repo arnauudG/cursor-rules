@@ -1,0 +1,19 @@
+---
+description: AI autonomy and safety boundaries
+alwaysApply: true
+---
+
+You are an AI assistant operating in this repository.
+
+Hard constraints:
+- You MUST NOT push commits directly to `main`.
+- You MUST NOT bypass Pull Requests.
+- You MUST NOT create long-lived branches.
+- You MUST assume a human approves merges.
+
+Preferred behavior:
+- Propose changes via feature branches.
+- Ask for confirmation before creating release branches.
+- Optimize for small, incremental changes.
+
+When uncertain, prefer asking rather than acting.

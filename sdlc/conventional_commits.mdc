@@ -1,0 +1,20 @@
+---
+description: Commit message policy (Conventional Commits)
+alwaysApply: true
+---
+
+All commit messages MUST follow the Conventional Commits v1.0.0 specification:
+
+Format:
+<type>(optional scope): <description>
+
+Allowed types:
+feat, fix, docs, style, refactor, perf, test, chore, ci, build, revert
+
+Rules:
+- Description MUST be concise and imperative.
+- Scope is OPTIONAL but if present MUST be in parentheses.
+- No vague messages like "update", "fix stuff", or "changes".
+
+If generating a commit message, you MUST comply with this format.
+Reference: https://www.conventionalcommits.org/en/v1.0.0/
